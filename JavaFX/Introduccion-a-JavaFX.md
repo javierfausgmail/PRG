@@ -1,6 +1,6 @@
 # Introducción a JavaFX
 
-JavaFX es una biblioteca de Java para construir interfaces gráficas. Una aplicación puede abrir ventanas, mostrar información y reaccionar cuando el usuario pulsa un botón o escribe en un campo. En la práctica de la calculadora usarás una interfaz gráfica para ejecutar código Java como el que ya conoces, con variables, métodos y estructuras de decisión. [Guía de OpenJFX](https://openjfx.io/openjfx-docs/)
+JavaFX es una biblioteca de Java para construir interfaces gráficas. Una aplicación puede abrir ventanas, mostrar información y reaccionar cuando el usuario pulsa un botón o escribe en un campo. En la práctica usarás una interfaz gráfica para ejecutar código Java como el que ya conoces, con variables, métodos y estructuras de decisión. [Guía de OpenJFX](https://openjfx.io/openjfx-docs/)
 
 ## 1. De la ventana a cada control
 
